@@ -1,0 +1,15 @@
+# Jangan pernah commit secret atau database ke GitHub!
+.env
+backend/.env
+backend/mt5_bridge.env
+backend/data/
+*.db
+*.db-wal
+*.db-shm
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
